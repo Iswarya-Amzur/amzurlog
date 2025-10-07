@@ -12,13 +12,13 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="amzurlog",
-    version="1.2.0",
+    version="1.2.1",
     author="AmzurATG",
     author_email="support@amzur.com",
     description="A powerful, flexible, and easy-to-use logging library built from scratch",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/AmzurATG/amzurlog",
+    url="https://github.com/Iswarya-Amzur/amzurlog",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 5 - Production/Stable",
@@ -93,8 +93,8 @@ setup(
     },
     keywords="logging logger structured json performance monitoring context",
     project_urls={
-        "Bug Reports": "https://github.com/AmzurATG/amzurlog/issues",
-        "Source": "https://github.com/AmzurATG/amzurlog",
-        "Documentation": "https://github.com/AmzurATG/amzurlog/blob/main/README.md",
+        "Bug Reports": "https://github.com/Iswarya-Amzur/amzurlog/issues",
+        "Source": "https://github.com/Iswarya-Amzur/amzurlog",
+        "Documentation": "https://github.com/Iswarya-Amzur/amzurlog/blob/main/README.md",
     },
 )

@@ -125,7 +125,7 @@ except Exception:
 
 ```bash
 # Clone the repository
-git clone https://github.com/AmzurATG/amzurlog.git
+git clone https://github.com/Iswarya-Amzur/amzurlog.git
 cd amzurlog
 
 # Install in development mode with all dependencies
@@ -165,8 +165,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 🐛 [Report bugs](https://github.com/AmzurATG/amzurlog/issues)
-- 💡 [Request features](https://github.com/AmzurATG/amzurlog/issues)
+- 🐛 [Report bugs](https://github.com/Iswarya-Amzur/amzurlog/issues)
+- 💡 [Request features](https://github.com/Iswarya-Amzur/amzurlog/issues)
 - 📧 [Email support](mailto:support@amzur.com)
 
 ---
